@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JSON-LD Store Catalog</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "Clarity USB-C Webcam 4K",
+            "description": "4K autofocus webcam with dual noise-canceling microphones.",
+            "sku": "CAM-4K-701",
+            "category": "Electronics",
+            "brand": {"@type": "Brand", "name": "Clarity"},
+            "offers": {
+              "@type": "Offer",
+              "price": "129.95",
+              "availability": "https://schema.org/InStock"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "QuietType Wrist Rest",
+            "description": "Memory foam wrist rest for 75% mechanical keyboards.",
+            "sku": "ACC-WRT-702",
+            "category": "Accessories",
+            "offers": {
+              "@type": "Offer",
+              "price": "29.00",
+              "availability": "https://schema.org/OutOfStock"
+            }
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <p>Structured JSON-LD catalog page.</p>
+</body>
+</html>

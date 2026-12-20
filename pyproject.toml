@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+pythonpath = ["code"]
+testpaths = ["tests"]
+
+[tool.pyright]
+extraPaths = ["code"]
+venvPath = "."
+venv = ".venv"

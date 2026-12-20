@@ -1,0 +1,214 @@
+{
+  "products": [
+    {
+      "name": "AeroBook Pro 14 Laptop",
+      "description": "14-inch aluminum ultrabook with 16GB RAM and 512GB NVMe SSD.",
+      "price": 1299.99,
+      "stock": 15,
+      "category": "Electronics",
+      "sku": "ELEC-LAP-001",
+      "attributes": {
+        "cpu": "M3 Pro 11-core",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "display": "14.2-inch Liquid Retina"
+      },
+      "source_url": null
+    },
+    {
+      "name": "PixelView 27 4K Monitor",
+      "description": "27-inch IPS 4K UHD monitor with USB-C 90W power delivery.",
+      "price": 449.50,
+      "stock": 22,
+      "category": "Electronics",
+      "sku": "ELEC-MON-002",
+      "attributes": {
+        "resolution": "3840x2160",
+        "panel": "IPS",
+        "refresh_rate": "60Hz",
+        "ports": "USB-C 90W, HDMI 2.1, DisplayPort"
+      },
+      "source_url": null
+    },
+    {
+      "name": "SwiftCharge 100W GaN Adapter",
+      "description": "Compact 4-port USB-C GaN fast charger for laptops and phones.",
+      "price": 59.99,
+      "stock": 40,
+      "category": "Electronics",
+      "sku": "ELEC-CHG-003",
+      "attributes": {
+        "wattage": "100W",
+        "ports": "3x USB-C, 1x USB-A",
+        "technology": "GaN"
+      },
+      "source_url": null
+    },
+    {
+      "name": "SoundWave ANC Headphones",
+      "description": "Over-ear wireless headphones with active noise cancellation and 35h battery.",
+      "price": 249.00,
+      "stock": 25,
+      "category": "Audio",
+      "sku": "AUD-HDP-001",
+      "attributes": {
+        "battery_life": "35 hours",
+        "bluetooth": "5.3",
+        "anc": true,
+        "weight_g": 254
+      },
+      "source_url": null
+    },
+    {
+      "name": "EchoPods Mini Earbuds",
+      "description": "True wireless earbuds with IPX5 water resistance and wireless charging case.",
+      "price": 119.00,
+      "stock": 35,
+      "category": "Audio",
+      "sku": "AUD-EAR-002",
+      "attributes": {
+        "battery_life": "8h + 24h case",
+        "water_resistance": "IPX5",
+        "bluetooth": "5.3"
+      },
+      "source_url": null
+    },
+    {
+      "name": "StudioMic USB Condenser",
+      "description": "Cardioid USB-C condenser microphone for podcasts, calls, and streaming.",
+      "price": 139.99,
+      "stock": 18,
+      "category": "Audio",
+      "sku": "AUD-MIC-003",
+      "attributes": {
+        "polar_pattern": "Cardioid",
+        "sample_rate": "96kHz/24-bit",
+        "connection": "USB-C"
+      },
+      "source_url": null
+    },
+    {
+      "name": "KeyCraft Mechanical Keyboard",
+      "description": "75% hot-swappable wireless mechanical keyboard with tactile switches.",
+      "price": 159.00,
+      "stock": 30,
+      "category": "Accessories",
+      "sku": "ACC-KEY-001",
+      "attributes": {
+        "layout": "75%",
+        "switches": "Tactile Brown",
+        "connectivity": "Bluetooth 5.1 / 2.4GHz / USB-C",
+        "backlight": "White LED"
+      },
+      "source_url": null
+    },
+    {
+      "name": "GlidePro Ergonomic Mouse",
+      "description": "Wireless vertical ergonomic mouse with adjustable DPI up to 4000.",
+      "price": 69.99,
+      "stock": 45,
+      "category": "Accessories",
+      "sku": "ACC-MSE-002",
+      "attributes": {
+        "dpi": "800-4000",
+        "buttons": 6,
+        "connectivity": "USB-C / Bluetooth"
+      },
+      "source_url": null
+    },
+    {
+      "name": "DockHub 9-in-1 USB-C Hub",
+      "description": "Aluminum USB-C hub with 4K HDMI, Gigabit Ethernet, SD reader, and 100W PD.",
+      "price": 49.99,
+      "stock": 50,
+      "category": "Accessories",
+      "sku": "ACC-HUB-003",
+      "attributes": {
+        "hdmi": "4K 60Hz",
+        "ethernet": "1Gbps",
+        "pd_passthrough": "100W"
+      },
+      "source_url": null
+    },
+    {
+      "name": "ErgoRise Standing Desk Frame",
+      "description": "Dual-motor electric standing desk frame with 4 memory presets.",
+      "price": 389.00,
+      "stock": 10,
+      "category": "Home Office",
+      "sku": "OFF-DSK-001",
+      "attributes": {
+        "height_range_cm": "62-127",
+        "max_load_kg": 120,
+        "motors": "Dual"
+      },
+      "source_url": null
+    },
+    {
+      "name": "Lumina LED Desk Lamp",
+      "description": "Architect-style clamp desk lamp with stepless dimming and color temperature.",
+      "price": 74.50,
+      "stock": 28,
+      "category": "Home Office",
+      "sku": "OFF-LMP-002",
+      "attributes": {
+        "color_temp": "2700K-6500K",
+        "cri": 95,
+        "mount": "Desk Clamp"
+      },
+      "source_url": null
+    },
+    {
+      "name": "FlexMesh Ergonomic Chair",
+      "description": "Breathable mesh office chair with adjustable lumbar support and 3D armrests.",
+      "price": 329.00,
+      "stock": 12,
+      "category": "Home Office",
+      "sku": "OFF-CHR-003",
+      "attributes": {
+        "material": "Breathable Mesh",
+        "lumbar_support": "Adjustable",
+        "max_weight_kg": 135
+      },
+      "source_url": null
+    }
+  ],
+  "customers": [
+    {
+      "name": "Alice Rahman",
+      "email": "alice@example.com",
+      "phone": "+1-555-0101",
+      "address": "123 Maple Street, Austin, TX 78701"
+    },
+    {
+      "name": "Bob Chen",
+      "email": "bob@example.com",
+      "phone": "+1-555-0102",
+      "address": "456 Oak Avenue, Seattle, WA 98101"
+    },
+    {
+      "name": "Clara Gomez",
+      "email": "clara@example.com",
+      "phone": "+1-555-0103",
+      "address": "789 Pine Road, Denver, CO 80202"
+    }
+  ],
+  "orders": [
+    {
+      "customer_email": "alice@example.com",
+      "status": "confirmed",
+      "items": [
+        { "sku": "ELEC-LAP-001", "quantity": 1 },
+        { "sku": "ACC-HUB-003", "quantity": 2 }
+      ]
+    },
+    {
+      "customer_email": "bob@example.com",
+      "status": "shipped",
+      "items": [
+        { "sku": "AUD-HDP-001", "quantity": 1 },
+        { "sku": "ACC-KEY-001", "quantity": 1 }
+      ]
+    }
+  ]
+}
